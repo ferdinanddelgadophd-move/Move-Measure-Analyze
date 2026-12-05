@@ -496,6 +496,31 @@
             grid-template-columns: repeat(6, 1fr);
             gap: 1.5rem;
         }
+        .package-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            align-items: start;
+        }
+        .package-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .package-column-header {
+            border-top: 4px solid var(--gold);
+            padding-top: 1rem;
+        }
+        .package-column-header h3 {
+            font-size: 2.2rem;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        .package-column-header p {
+            color: var(--gray-text);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
         .service-card {
             background: var(--paper);
             border: 1px solid var(--gray-line);
@@ -1708,6 +1733,7 @@
             .explainer-grid { grid-template-columns: 1fr; gap: 3rem; }
             .explainer-visual { position: static; }
             .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .package-columns { grid-template-columns: 1fr; }
             .service-card.span-2,
             .service-card.span-3,
             .service-card.span-4,
@@ -1928,17 +1954,17 @@
         </div>
     </section>
 
-    <!-- TEAM COMBINE -->
-    <section id="combine" class="explainer">
+    <!-- TEAM PERFORMANCE TESTING -->
+    <section id="team-performance-testing" class="explainer">
         <div class="container">
             <div style="max-width: 700px;">
                 <div class="eyebrow reveal">For Schools, Teams, and Clubs</div>
-                <h2 class="h-display reveal reveal-delay-1">A combine your staff can <span class="it">plan around.</span></h2>
-                <p class="lede reveal reveal-delay-2">Stop guessing who is fast, who is powerful, and who is quietly favoring one side. The Team Combine measures your whole roster in one session, on your turf, and turns it into reports you can act on the same week.</p>
+                <h2 class="h-display reveal reveal-delay-1">Team testing your staff can <span class="it">plan around.</span></h2>
+                <p class="lede reveal reveal-delay-2">Stop guessing who is fast, who is powerful, and who is quietly favoring one side. Team Performance Testing measures your whole roster in one session, on your turf, and turns it into reports you can act on the same week.</p>
                 <p class="lede reveal reveal-delay-2" style="margin-top: 1rem;"><strong>Starting bookings in February for the Dayton, Ohio region.</strong></p>
             </div>
 
-            <p class="explainer-closer reveal" style="margin-top: 2.5rem; text-align: left;"><strong>Included in every combine:</strong> balance testing, quiet standing with eyes open and eyes closed on the force plates. Every athlete report includes their stabilograms, one graph per stance with all trials overlaid.</p>
+            <p class="explainer-closer reveal" style="margin-top: 2.5rem; text-align: left;"><strong>Included in every team session:</strong> balance testing, quiet standing with eyes open and eyes closed on the force plates. Every athlete report includes their stabilograms, one graph per stance with all trials overlaid.</p>
 
             <p class="explainer-closer reveal" style="text-align: left;"><strong>Then choose 2 measures:</strong></p>
 
@@ -2003,12 +2029,71 @@
             <div class="services-header reveal">
                 <div class="eyebrow">Practice One &middot; Assessment</div>
                 <h2 class="h-display">Force &amp; <span class="it">Power</span> Assessment</h2>
-                <p class="lede">Professional-grade testing with individualized reporting. Use as a one-time snapshot, or repeat across a season to measure what's actually changing.</p>
+                <p class="lede">Team packages are on the left. Individual packages are on the right. Professional-grade testing with individualized reporting, as a one-time snapshot or repeated across a season.</p>
             </div>
 
-            <div class="services-grid">
+            <div class="package-columns">
+                <div class="package-column">
+                    <div class="package-column-header reveal">
+                        <div class="eyebrow">For Teams</div>
+                        <h3>Team Packages</h3>
+                        <p>Testing for schools, teams, and clubs at your facility.</p>
+                    </div>
+                <!-- Team Baseline (span 4) -->
+                <div class="service-card reveal">
+                    <div class="service-tag-row">
+                        <span class="service-tag">Teams &amp; Clubs</span>
+                    </div>
+                    <h3>Team <span class="it">Performance Testing</span></h3>
+                    <p class="service-desc">A one-day speed and power team session for your whole roster: electronic sprint timing and force plate jump testing, turned into reports you can plan the season around.</p>
+                    <div class="service-price-row">
+                        <span class="service-price">$1,500</span>
+                        <span class="service-price-unit">/ up to 20 athletes</span>
+                    </div>
+                    <ul class="service-details">
+                        <li>Starting bookings in February for the Dayton, Ohio region</li>
+                        <li>Balance in every team session: quiet standing, eyes open and eyes closed</li>
+                        <li>Plus your choice of 2 measures: timed sprints, agility, countermovement jump, rebounding jumps, single-leg jumps, and isometric strength tests (mid-thigh pull, squat, single-leg pull, calf raise hold)</li>
+                        <li>Sprint distance set by your facility: ideal is a safe 30 to 40 m straightaway</li>
+                        <li>Force plate power, rate of force development, and reactive strength</li>
+                        <li>2&#8211;2.5 hour session (excludes warm-up)</li>
+                        <li>Team report with graphs and roster comparisons, within 48 hours</li>
+                        <li>Individual report for every athlete</li>
+                        <li>Coach summary with follow-up call</li>
+                        <li class="note">Retest pricing available for a mid or late season comparison.</li>
+                    </ul>
+                </div>
+                <!-- Team Add-On (span 2) -->
+                <div class="service-card reveal reveal-delay-1">
+                    <div class="service-tag-row">
+                        <span class="service-tag">Large Groups</span>
+                    </div>
+                    <h3>Team Performance Testing Add-On</h3>
+                    <p class="service-desc">For rosters past the 20-athlete base. Same team session battery, same individual reporting.</p>
+                    <div class="service-price-row">
+                        <span class="service-price">$50</span>
+                        <span class="service-price-unit">/ athlete (21&#8211;30)</span>
+                    </div>
+                    <div class="service-price-row" style="margin-top: 0.4rem;">
+                        <span class="service-price-extra">$45</span>
+                        <span class="service-price-unit">/ athlete (31+)</span>
+                    </div>
+                    <ul class="service-details">
+                        <li>Same menu: balance plus your 2 chosen measures</li>
+                        <li>Team and individual reports included</li>
+                        <li>Volume discount on larger rosters</li>
+                    </ul>
+                </div>
+                </div>
+
+                <div class="package-column">
+                    <div class="package-column-header reveal">
+                        <div class="eyebrow">For Individuals</div>
+                        <h3>Individual Packages</h3>
+                        <p>Testing for one athlete, with individual reporting and recommendations.</p>
+                    </div>
                 <!-- Featured: 3-Session (span 3, dark) -->
-                <div class="service-card span-3 featured reveal">
+                <div class="service-card featured reveal">
                     <div class="service-tag-row">
                         <span class="service-tag">Individual</span>
                         <span class="service-tag service-tag-rec">Most Popular</span>
@@ -2027,9 +2112,8 @@
                         <li>Updated recommendations after each session</li>
                     </ul>
                 </div>
-
                 <!-- Individual single session (span 3) -->
-                <div class="service-card span-3 reveal reveal-delay-1">
+                <div class="service-card reveal reveal-delay-1">
                     <div class="service-tag-row">
                         <span class="service-tag">Individual</span>
                     </div>
@@ -2047,57 +2131,9 @@
                         <li>Training recommendations</li>
                     </ul>
                 </div>
-
-                <!-- Team Baseline (span 4) -->
-                <div class="service-card span-4 reveal">
-                    <div class="service-tag-row">
-                        <span class="service-tag">Teams &amp; Clubs</span>
-                    </div>
-                    <h3>Team <span class="it">Combine</span></h3>
-                    <p class="service-desc">A one-day speed and power combine for your whole roster: electronic sprint timing and force plate jump testing, turned into reports you can plan the season around.</p>
-                    <div class="service-price-row">
-                        <span class="service-price">$1,500</span>
-                        <span class="service-price-unit">/ up to 20 athletes</span>
-                    </div>
-                    <ul class="service-details">
-                        <li>Starting bookings in February for the Dayton, Ohio region</li>
-                        <li>Balance in every combine: quiet standing, eyes open and eyes closed</li>
-                        <li>Plus your choice of 2 measures: timed sprints, agility, countermovement jump, rebounding jumps, single-leg jumps, and isometric strength tests (mid-thigh pull, squat, single-leg pull, calf raise hold)</li>
-                        <li>Sprint distance set by your facility: ideal is a safe 30 to 40 m straightaway</li>
-                        <li>Force plate power, rate of force development, and reactive strength</li>
-                        <li>2&#8211;2.5 hour session (excludes warm-up)</li>
-                        <li>Team report with graphs and roster comparisons, within 48 hours</li>
-                        <li>Individual report for every athlete</li>
-                        <li>Coach summary with follow-up call</li>
-                        <li class="note">Retest pricing available for a mid or late season comparison.</li>
-                    </ul>
-                </div>
-
-                <!-- Team Add-On (span 2) -->
-                <div class="service-card span-2 reveal reveal-delay-1">
-                    <div class="service-tag-row">
-                        <span class="service-tag">Large Groups</span>
-                    </div>
-                    <h3>Combine Add-On</h3>
-                    <p class="service-desc">For rosters past the 20-athlete base. Same combine battery, same individual reporting.</p>
-                    <div class="service-price-row">
-                        <span class="service-price">$50</span>
-                        <span class="service-price-unit">/ athlete (21&#8211;30)</span>
-                    </div>
-                    <div class="service-price-row" style="margin-top: 0.4rem;">
-                        <span class="service-price-extra">$45</span>
-                        <span class="service-price-unit">/ athlete (31+)</span>
-                    </div>
-                    <ul class="service-details">
-                        <li>Same menu: balance plus your 2 chosen measures</li>
-                        <li>Team and individual reports included</li>
-                        <li>Volume discount on larger rosters</li>
-                    </ul>
-                </div>
-
                 <!-- Asymmetry Audit (span 6 - full width) -->
-                <div class="service-card span-6 reveal">
-                    <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; align-items: center;">
+                <div class="service-card reveal">
+                    <div style="display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: start;">
                         <div>
                             <div class="service-tag-row">
                                 <span class="service-tag">Injured &middot; Return-to-Sport</span>
@@ -2109,7 +2145,7 @@
                                 <span class="service-price-unit">/ session</span>
                             </div>
                         </div>
-                        <ul class="service-details" style="border-top: none; margin-top: 0; padding-top: 0; border-left: 1px solid var(--gray-line); padding-left: 2rem;">
+                        <ul class="service-details" style="margin-top: 0;">
                             <li>Unilateral (single-leg) jump testing</li>
                             <li>Left vs. right force comparison</li>
                             <li>Identifies compensations bilateral tests miss</li>
@@ -2117,6 +2153,7 @@
                             <li>Detailed asymmetry report with recommendations</li>
                         </ul>
                     </div>
+                </div>
                 </div>
             </div>
 
@@ -2520,14 +2557,14 @@
                     <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
                         <span class="faq-q-left"><span class="faq-tag faq-tag-assessment">Assessment</span>How long does a testing session take?</span>
                     </div>
-                    <div class="faq-a"><p>For individuals, about 30&#8211;60 minutes depending on the assessments. For a team combine of 20 athletes running balance plus their 2 chosen measures, expect 2&#8211;2.5 hours (excluding warm-up time).</p></div>
+                    <div class="faq-a"><p>For individuals, about 30&#8211;60 minutes depending on the assessments. For a team performance testing session of 20 athletes running balance plus their 2 chosen measures, expect 2&#8211;2.5 hours (excluding warm-up time).</p></div>
                 </div>
 
                 <div class="faq-item">
                     <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
                         <span class="faq-q-left"><span class="faq-tag faq-tag-assessment">Assessment</span>What space or equipment do you need at our facility?</span>
                     </div>
-                    <div class="faq-a"><p>A flat, hard surface for the force plates is essential. For sprint timing, the distance is set by your facility: a field house or track is ideal, a long hallway works, and 30 to 40 m of clear, safe straightaway is the sweet spot. If your combine includes isometric testing such as the isometric mid-thigh pull (IMTP), access to a weight room with racks is needed. For drop/depth jumps, we'll need boxes or a platform. We'll discuss specifics during the consultation.</p></div>
+                    <div class="faq-a"><p>A flat, hard surface for the force plates is essential. For sprint timing, the distance is set by your facility: a field house or track is ideal, a long hallway works, and 30 to 40 m of clear, safe straightaway is the sweet spot. If your team session includes isometric testing such as the isometric mid-thigh pull (IMTP), access to a weight room with racks is needed. For drop/depth jumps, we'll need boxes or a platform. We'll discuss specifics during the consultation.</p></div>
                 </div>
 
                 <div class="faq-item">
@@ -2541,7 +2578,7 @@
                     <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
                         <span class="faq-q-left"><span class="faq-tag faq-tag-assessment">Assessment</span>What's the difference between individual and team reports?</span>
                     </div>
-                    <div class="faq-a"><p>Individual athletes receive 4 assessments with in-depth analysis, detailed written interpretation, and comprehensive training recommendations. Every combine athlete receives an individual report with their key metrics, graphs, a composite asymmetry score, and two training priorities. The coach receives the team report on top of that: roster-wide comparisons, team averages and graphs, a watch list with next steps, and a follow-up call to discuss the full picture. If a team athlete needs deeper analysis, they can book an individual session.</p></div>
+                    <div class="faq-a"><p>Individual athletes receive 4 assessments with in-depth analysis, detailed written interpretation, and comprehensive training recommendations. Every team session athlete receives an individual report with their key metrics, graphs, a composite asymmetry score, and two training priorities. The coach receives the team report on top of that: roster-wide comparisons, team averages and graphs, a watch list with next steps, and a follow-up call to discuss the full picture. If a team athlete needs deeper analysis, they can book an individual session.</p></div>
                 </div>
 
                 <div class="faq-item">
@@ -2674,7 +2711,7 @@
                                 <option value="individual">Athlete Performance Assessment (Individual)</option>
                                 <option value="monitoring">3-Session Performance Package</option>
                                 <option value="asymmetry">Asymmetry Audit (Injured/RTS)</option>
-                                <option value="team">Team Combine (Team)</option>
+                                <option value="team">Team Performance Testing (Team)</option>
                                 <option value="projections-individual">Track &amp; Field Projections (Individual)</option>
                                 <option value="projections-team">Track &amp; Field Projections (Team)</option>
                                 <option value="consulting-onetime">Sport Consulting (One-Time Review)</option>
