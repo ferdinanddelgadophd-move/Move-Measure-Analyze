@@ -610,6 +610,24 @@
         footer p a { color: var(--gold); text-decoration: none; }
         .footer-disclaimer { margin-top: 0.75rem; font-size: 0.7rem; color: #555; }
 
+        /* Tablet and small-laptop nav: collapse to the menu button so the full link list fits */
+        @media (max-width: 1080px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%; left: 0; right: 0;
+                background: var(--white);
+                flex-direction: column;
+                padding: 1rem 1.5rem;
+                gap: 1rem;
+                border-bottom: 1px solid var(--gray-lighter);
+            }
+            .nav-links.open { display: flex; }
+            .hamburger { display: flex; }
+            .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+            .hamburger.active span:nth-child(2) { opacity: 0; }
+            .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+        }
         @media (max-width: 768px) {
             nav { padding: 0.75rem 1.25rem; }
             .nav-links {
@@ -664,7 +682,7 @@
             <img src="Logo_Transparent.png" alt="Move, Measure, Analyze">
             <span>Move, Measure, Analyze</span>
         </a>
-        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" onclick="this.classList.toggle('active'); document.querySelector('.nav-links').classList.toggle('open');">
+        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" onclick="this.classList.toggle('active'); document.querySelector('.nav-links').classList.toggle('open');" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
             <span></span><span></span><span></span>
         </div>
         <div class="nav-links">
@@ -672,6 +690,7 @@
             <a href="athletes.html">Athletes</a>
             <a href="balance.html" class="active">Balance</a>
             <a href="performance-projections.html">Projections</a>
+            <a href="consulting.html">Scientific Consulting</a>
             <a href="services.html">Services</a>
             <a href="about.html">About</a>
             <a href="mailto:fdelgadophd@movemeasure.com">Contact</a>

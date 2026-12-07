@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services | Move, Measure, Analyze</title>
-    <meta name="description" content="An overview of every service Move, Measure, Analyze offers: force plate assessment, speed development consulting, track & field projections, and balance & fall-risk assessments.">
+    <meta name="description" content="An overview of every service Move, Measure, Analyze offers: force plate assessment, speed development consulting, track & field projections, balance & fall-risk assessments, and scientific & research consulting.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -181,6 +181,20 @@
         .reveal-delay-3 { transition-delay: 0.3s; }
 
         /* ===== RESPONSIVE ===== */
+        /* Tablet and small-laptop nav: collapse to the menu button so the full link list fits */
+        @media (max-width: 1240px) {
+            .nav-links {
+                display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--black);
+                flex-direction: column; padding: 1.25rem 1.5rem; gap: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+            .nav-links a { padding: 0.6rem 0; }
+            .nav-cta { display: inline-block; text-align: center; }
+            .nav-links.open { display: flex; }
+            .hamburger { display: flex; }
+            .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+            .hamburger.active span:nth-child(2) { opacity: 0; }
+            .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+        }
         @media (max-width: 980px) {
             .footer-top { grid-template-columns: 1fr; }
             .service-row { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -245,7 +259,7 @@
                 <span class="sub">mobile sports science</span>
             </div>
         </a>
-        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" onclick="this.classList.toggle('active'); document.querySelector('.nav-links').classList.toggle('open');">
+        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" onclick="this.classList.toggle('active'); document.querySelector('.nav-links').classList.toggle('open');" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
             <span></span><span></span><span></span>
         </div>
         <div class="nav-links">
@@ -253,6 +267,7 @@
             <a href="athletes.html">Athletes</a>
             <a href="balance.html">Balance</a>
             <a href="performance-projections.html">Projections</a>
+            <a href="consulting.html">Scientific Consulting</a>
             <a href="services.html" class="active">Services</a>
             <a href="about.html">About</a>
             <a href="athletes.html#contact" class="nav-cta">Book a Call</a>
@@ -266,7 +281,7 @@
                 <div class="hero-eyebrow reveal">What We Do</div>
                 <h1 class="reveal reveal-delay-1">Every way we <span class="it" style="color: var(--gold-deep);">help</span> &ndash; in one place.</h1>
                 <p class="hero-sub reveal reveal-delay-2">
-                    Four practices, one mobile lab. Below is a quick look at each &ndash; click through to any of them for full pricing, session details, and booking.
+                    Five practices, one founder. Below is a quick look at each. Click through to any of them for full pricing, session details, and booking.
                 </p>
             </div>
         </div>
@@ -341,6 +356,19 @@
                     </div>
                 </div>
 
+                <div class="service-row reveal">
+                    <div>
+                        <div class="service-row-tag">For Organizations &amp; Researchers</div>
+                        <h3>Scientific &amp; Research <span class="it">Consulting</span></h3>
+                        <p>Independent scientific and analytical consulting in research design, statistics, measurement science, technology evaluation, and human performance. A separate practice from speed and power consulting, available remotely or on-site.</p>
+                    </div>
+                    <div class="service-row-side">
+                        <span class="service-row-from">pricing</span>
+                        <span class="service-row-price">By Scope</span>
+                        <a href="consulting.html" class="btn-outline-dark">See consulting services</a>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
@@ -349,7 +377,7 @@
     <section class="cta-bridge">
         <div class="cta-bridge-inner reveal">
             <h3>Not sure which one <span class="it">fits?</span></h3>
-            <p>Most questions get answered faster on a quick call than by reading four pages. Tell us what you're working with and we'll point you to the right service.</p>
+            <p>Most questions get answered faster on a quick call than by reading five pages. Tell us what you're working with and we'll point you to the right service.</p>
             <a href="athletes.html#contact" class="btn-primary">Book a Free Call</a>
         </div>
     </section>
@@ -375,6 +403,7 @@
                     <a href="athletes.html">Athletes &amp; Teams</a>
                     <a href="balance.html">Balance &amp; Falls</a>
                     <a href="performance-projections.html">Track &amp; Field Projections</a>
+                    <a href="consulting.html">Scientific Consulting</a>
                     <a href="athletes.html#contact">Contact</a>
                 </div>
                 <div class="footer-col">

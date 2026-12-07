@@ -454,6 +454,14 @@
             border-radius: 4px;
         }
 
+        /* Full-width card for Scientific & Research Consulting (sits under the three pillars) */
+        .pillar-wide {
+            grid-column: 1 / -1;
+            display: grid; grid-template-columns: 1.1fr 1fr; gap: 0 3rem; align-items: center;
+        }
+        .pillar-wide ul { margin-bottom: 1.25rem; }
+        .pillar-wide > p { margin-bottom: 0; }
+
         /* ── WORKFLOW ── */
         .workflow { padding: 4rem 0; background: var(--off-white); border-top: 1px solid var(--gray-lighter); border-bottom: 1px solid var(--gray-lighter); }
         .steps {
@@ -657,10 +665,24 @@
         /* ── RESPONSIVE ── */
         @media (max-width: 960px) {
             .pillars-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+            .pillar-wide { display: flex; }
+            .pillar-wide > p { margin-bottom: 1.25rem; }
             .metrics-grid { grid-template-columns: repeat(2, 1fr); }
             .steps { grid-template-columns: 1fr; max-width: 560px; margin-left: auto; margin-right: auto; }
             .contact-grid { grid-template-columns: 1fr; }
             .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        /* Tablet and small-laptop nav: collapse to the menu button so the full link list fits */
+        @media (max-width: 1320px) {
+            .hamburger { display: flex; }
+            .nav-links {
+                display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--black);
+                flex-direction: column; align-items: flex-start; gap: 0.25rem; padding: 1rem 2rem 1.25rem;
+                border-bottom: 2px solid var(--gold);
+            }
+            .nav-links.open { display: flex; }
+            .nav-links li { width: 100%; }
+            .nav-links a { display: block; padding: 0.6rem 0; }
         }
         @media (max-width: 800px) {
             nav { padding: 0.75rem 1.25rem; }
@@ -728,7 +750,7 @@
             <span>Move, Measure, Analyze</span>
         </a>
         <div class="nav-right">
-            <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" onclick="this.classList.toggle('active'); document.querySelector('.nav-links').classList.toggle('open');">
+            <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" onclick="this.classList.toggle('active'); document.querySelector('.nav-links').classList.toggle('open');" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
                 <span></span><span></span><span></span>
             </div>
             <ul class="nav-links">
@@ -736,6 +758,7 @@
                 <li><a href="athletes.html">Athletes</a></li>
                 <li><a href="balance.html">Balance</a></li>
                 <li><a href="performance-projections.html">Projections</a></li>
+                <li><a href="consulting.html">Scientific Consulting</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="mailto:fdelgadophd@movemeasure.com">Contact</a></li>
@@ -754,7 +777,7 @@
                 <a href="https://calendar.app.google/rgdS3V4M1pJYcNk56" target="_blank" rel="noopener" class="btn btn-gold">Schedule Assessment</a>
                 <a href="services.html" class="btn btn-outline">Explore Services &amp; Projections</a>
             </div>
-            <p class="hero-scope fade-in fade-in-delay-3">Force &amp; Power Assessments &middot; Sprint Integration Consulting &middot; Track &amp; Field Projections &middot; Balance &amp; Fall Prevention</p>
+            <p class="hero-scope fade-in fade-in-delay-3">Force &amp; Power Assessments &middot; Sprint Integration Consulting &middot; Track &amp; Field Projections &middot; Balance &amp; Fall Prevention &middot; Scientific &amp; Research Consulting</p>
         </div>
     </header>
 
@@ -878,6 +901,26 @@
                     </ul>
                     <span class="pillar-cta">View Balance Protocols <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
                 </a>
+                <a href="consulting.html" class="pillar pillar-wide fade-in fade-in-delay-3">
+                    <div>
+                        <div class="pillar-top">
+                            <div class="pillar-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16 19 7"/><circle cx="8" cy="12" r="1"/><circle cx="11" cy="14" r="1"/><circle cx="13" cy="9" r="1"/><circle cx="16" cy="11" r="1"/><circle cx="18" cy="6" r="1"/></svg>
+                            </div>
+                            <span class="pillar-tag">Organizations &amp; Research</span>
+                        </div>
+                        <h3>Scientific &amp; Research Consulting</h3>
+                        <p>Independent scientific and analytical consulting in research design, statistics, measurement science, technology evaluation, and human performance.</p>
+                    </div>
+                    <div>
+                        <ul>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Research design, sample size, and statistical analysis</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Measurement reliability and sports technology evaluation</li>
+                            <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Data science, automated reporting, and staff education</li>
+                        </ul>
+                        <span class="pillar-cta">Explore Scientific Consulting <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                    </div>
+                </a>
             </div>
         </div>
     </section>
@@ -979,6 +1022,7 @@
                         <li><a href="athletes.html">High-Performance Athletes</a></li>
                         <li><a href="balance.html">Balance &amp; Fall Prevention</a></li>
                         <li><a href="performance-projections.html">Track &amp; Field Projections</a></li>
+                        <li><a href="consulting.html">Scientific &amp; Research Consulting</a></li>
                         <li><a href="services.html">Services &amp; Pricing</a></li>
                         <li><a href="about.html">About Dr. Delgado</a></li>
                     </ul>

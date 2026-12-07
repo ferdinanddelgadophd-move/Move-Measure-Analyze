@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific &amp; Research Consulting | Move, Measure, Analyze</title>
+    <meta name="description" content="Independent scientific and research consulting in study design, statistical analysis, measurement reliability, technology evaluation, sports science, and human performance analytics.">
+    <link rel="canonical" href="https://movemeasure.com/consulting.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Move, Measure, Analyze">
+    <meta property="og:title" content="Scientific &amp; Research Consulting | Move, Measure, Analyze">
+    <meta property="og:description" content="Independent scientific and research consulting in study design, statistical analysis, measurement reliability, technology evaluation, sports science, and human performance analytics.">
+    <meta property="og:url" content="https://movemeasure.com/consulting.html">
+    <meta property="og:image" content="https://movemeasure.com/cmj-force-curve.png">
+    <meta property="og:image:alt" content="Countermovement jump force-time curve with left and right force traces and an asymmetry panel">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Scientific &amp; Research Consulting | Move, Measure, Analyze">
+    <meta name="twitter:description" content="Independent scientific and research consulting in study design, statistical analysis, measurement reliability, technology evaluation, sports science, and human performance analytics.">
+    <meta name="twitter:image" content="https://movemeasure.com/cmj-force-curve.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Scientific & Research Consulting",
+        "serviceType": "Scientific and research consulting",
+        "url": "https://movemeasure.com/consulting.html",
+        "description": "Independent scientific and research consulting in study design, statistical analysis, measurement reliability, technology evaluation, sports science, and human performance analytics. Remote consulting and on-site services available.",
+        "provider": {
+            "@type": "LocalBusiness",
+            "name": "Move, Measure, Analyze LLC",
+            "url": "https://movemeasure.com",
+            "email": "fdelgadophd@movemeasure.com",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Dayton",
+                "addressRegion": "OH",
+                "addressCountry": "US"
+            }
+        },
+        "audience": {
+            "@type": "Audience",
+            "audienceType": "Athletic organizations, sports and health technology companies, research laboratories, academic and independent researchers, healthcare and rehabilitation organizations, and nonprofit organizations"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Consulting service areas",
+            "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Research & Assessment Design" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Statistical Consulting" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Measurement Science & Technology Evaluation" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Applied Sports Science & Human Performance" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Data Science & Analytics" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Education & Professional Development" } }
+            ]
+        }
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #0a0a0a;
+            --ink: #141414;
+            --paper: #ffffff;
+            --cream: #f4efe6;
+            --cream-deep: #ebe3d3;
+            --gold: #f4bd2a;
+            --gold-dark: #c8961f;
+            --gold-deep: #8a6612;
+            --gray-line: #d8d4cb;
+            --gray-line-dark: #2a2a2a;
+            --gray-text: #4a4a4a;
+            --gray-mute: #8a8378;
+            --gray-mute-dark: #888;
+            --gray-mute-text: #6b655c; /* darker muted tone for small text (WCAG AA) */
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4 { font-family: 'Bebas Neue', sans-serif; font-weight: 400; letter-spacing: 0.015em; }
+        .it { font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; }
+        a:focus-visible, .hamburger:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+        .skip-link {
+            position: absolute; left: 1rem; top: -100px; z-index: 2000;
+            background: var(--gold); color: var(--black); padding: 0.6rem 1rem;
+            font-weight: 700; text-decoration: none;
+        }
+        .skip-link:focus { top: 1rem; }
+        .visually-hidden {
+            position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+            overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+        }
+
+        /* ===== NAV (matches site) ===== */
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            padding: 1rem 2rem;
+            display: flex; justify-content: space-between; align-items: center;
+            background: rgba(10,10,10,0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            transition: background 0.3s ease;
+        }
+        nav.scrolled { background: rgba(10,10,10,0.98); }
+        .nav-logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+        .nav-logo img { height: 36px; width: auto; filter: brightness(1.05); }
+        .nav-logo-text { display: flex; flex-direction: column; line-height: 1; }
+        .nav-logo-text .mark { font-family: 'Bebas Neue', sans-serif; font-size: 1.05rem; letter-spacing: 0.04em; color: var(--paper); }
+        .nav-logo-text .sub { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 0.7rem; color: var(--gold); margin-top: 2px; }
+        .nav-links { display: flex; gap: 2.25rem; align-items: center; }
+        .nav-links a {
+            text-decoration: none; font-size: 0.78rem; font-weight: 600;
+            letter-spacing: 0.12em; text-transform: uppercase;
+            color: rgba(255,255,255,0.7); transition: color 0.2s;
+            position: relative;
+        }
+        .nav-links a:hover { color: var(--gold); }
+        .nav-links a.active { color: var(--gold); }
+        .nav-links a.active::after { content: ''; position: absolute; bottom: -6px; left: 0; right: 0; height: 1px; background: var(--gold); }
+        .nav-cta { padding: 0.6rem 1.2rem; border: 1px solid var(--gold); color: var(--gold) !important; }
+        .nav-cta:hover { background: var(--gold); color: var(--black) !important; }
+        .nav-cta::after { display: none !important; }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 22px; height: 1.5px; background: var(--paper); transition: all 0.3s; }
+
+        /* ===== BUTTONS (matches site) ===== */
+        .btn-primary {
+            display: inline-block; background: var(--gold); color: var(--black);
+            padding: 1rem 2.25rem; font-weight: 700; font-size: 0.78rem;
+            letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none;
+            transition: all 0.3s cubic-bezier(.2,.7,.3,1); border: 1px solid var(--gold);
+        }
+        .btn-primary:hover { background: var(--paper); border-color: var(--paper); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(244,189,42,0.25); }
+        .btn-outline-dark {
+            display: inline-block; background: transparent; color: var(--ink);
+            padding: 0.95rem 2.25rem; font-weight: 700; font-size: 0.78rem;
+            letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none;
+            border: 1px solid var(--ink); transition: all 0.25s;
+        }
+        .btn-outline-dark:hover { background: var(--ink); color: var(--paper); }
+        .text-link { color: var(--gold-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+        .text-link:hover { color: var(--ink); }
+
+        /* ===== HERO ===== */
+        .hero {
+            position: relative; background: var(--cream); color: var(--ink);
+            padding: 9rem 2rem 5rem; overflow: hidden;
+        }
+        .hero-inner { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; }
+        .hero-eyebrow, .eyebrow {
+            display: inline-flex; align-items: center; gap: 0.75rem;
+            font-size: 0.75rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+            color: var(--gold-deep); margin-bottom: 1.5rem;
+        }
+        .hero-eyebrow::before, .eyebrow::before { content: ''; width: 32px; height: 1px; background: var(--gold-deep); }
+        .hero h1 {
+            font-size: clamp(2.8rem, 6.5vw, 5.2rem); line-height: 0.95;
+            letter-spacing: -0.01em; margin-bottom: 1.25rem; max-width: 20ch;
+            color: var(--ink);
+        }
+        .hero-tagline {
+            font-family: 'Instrument Serif', serif; font-style: italic;
+            font-size: clamp(1.25rem, 2.2vw, 1.6rem); color: var(--gold-deep);
+            margin-bottom: 1.75rem; max-width: 720px; line-height: 1.3;
+        }
+        .hero-sub {
+            font-size: clamp(1.02rem, 1.4vw, 1.12rem); color: var(--gray-text);
+            font-weight: 400; max-width: 680px; margin-bottom: 1.1rem; line-height: 1.65;
+        }
+        .hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2.25rem; }
+
+        /* ===== PRACTICE NOTE STRIP ===== */
+        .practice-note { background: var(--ink); color: rgba(255,255,255,0.8); padding: 1.1rem 2rem; }
+        .practice-note p { max-width: 1200px; margin: 0 auto; font-size: 0.98rem; line-height: 1.5; }
+        .practice-note strong { color: var(--paper); }
+        .practice-note a { color: var(--gold); font-weight: 600; text-underline-offset: 3px; }
+        .practice-note a:hover { color: var(--paper); }
+
+        /* ===== SECTION BASE ===== */
+        section { padding: 6.5rem 2rem; }
+        section[id] { scroll-margin-top: 72px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .section-alt { background: var(--cream); }
+        .section-head { max-width: 760px; margin: 0 auto 3rem; text-align: center; }
+        .section-head .eyebrow { justify-content: center; }
+        .section-head h2 { font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.05; }
+        .section-head h2 .it { color: var(--gold-deep); }
+        .section-lead { color: var(--gray-text); font-size: 1.02rem; margin-top: 1rem; line-height: 1.6; }
+
+        /* ===== SERVICE AREAS ===== */
+        .areas-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .area-card {
+            background: var(--paper); border: 1px solid var(--gray-line); border-top: 3px solid var(--gold);
+            padding: 2rem 2rem 2.1rem; display: flex; flex-direction: column;
+        }
+        .area-num { font-family: 'Bebas Neue', sans-serif; font-size: 1rem; letter-spacing: 0.1em; color: var(--gold-deep); margin-bottom: 0.6rem; }
+        .area-card h3 { font-size: 1.65rem; line-height: 1.05; margin-bottom: 0.75rem; }
+        .area-card > p { color: var(--gray-text); font-size: 0.96rem; line-height: 1.6; margin-bottom: 1.25rem; }
+        .area-label {
+            font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+            color: var(--gray-mute-text); margin-bottom: 0.65rem;
+        }
+        .area-card ul { list-style: none; }
+        .area-card li {
+            position: relative; padding-left: 1.1rem; font-size: 0.92rem; color: var(--ink);
+            line-height: 1.45; margin-bottom: 0.4rem;
+        }
+        .area-card li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; background: var(--gold); }
+        .area-note {
+            margin-top: auto; padding-top: 1.1rem; font-size: 0.88rem; color: var(--gray-text); line-height: 1.5;
+        }
+        .area-card ul + .area-note { margin-top: 1.1rem; border-top: 1px solid var(--gray-line); }
+
+        /* ===== WHO WE SERVE ===== */
+        .serve-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; list-style: none; }
+        .serve-grid li {
+            background: var(--paper); border: 1px solid var(--gray-line);
+            padding: 1.15rem 1.35rem; font-weight: 600; font-size: 0.98rem; line-height: 1.35;
+            display: flex; align-items: center; gap: 0.85rem;
+        }
+        .serve-grid li::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+
+        /* ===== EXAMPLES ===== */
+        .examples-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.5rem; }
+        .example-card { grid-column: span 2; border: 1px solid var(--gray-line); padding: 1.85rem 1.9rem; background: var(--paper); }
+        .example-card:nth-child(4) { grid-column: 2 / span 2; }
+        .example-tag {
+            display: inline-block; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+            color: var(--gold-deep); border: 1px solid rgba(138,102,18,0.4); padding: 0.25rem 0.55rem; margin-bottom: 1rem;
+        }
+        .example-card h3 { font-size: 1.45rem; line-height: 1.1; margin-bottom: 0.6rem; }
+        .example-card p { color: var(--gray-text); font-size: 0.95rem; line-height: 1.6; }
+        .fine-print { text-align: center; color: var(--gray-mute-text); font-size: 0.9rem; font-style: italic; margin-top: 2rem; }
+
+        /* ===== ENGAGEMENT MODELS ===== */
+        .models-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2.5rem; }
+        .model-card { background: var(--paper); border: 1px solid var(--gray-line); padding: 2.1rem 2.1rem; }
+        .model-card h3 { font-size: 1.75rem; line-height: 1.05; margin-bottom: 0.75rem; }
+        .model-card h3 .it { color: var(--gold-deep); }
+        .model-card p { color: var(--gray-text); font-size: 0.98rem; line-height: 1.6; }
+        .pricing-panel {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem;
+            background: var(--ink); color: rgba(255,255,255,0.78); padding: 2.5rem 2.75rem;
+        }
+        .pricing-panel h3 { font-size: 1.5rem; color: var(--paper); margin-bottom: 0.6rem; }
+        .pricing-panel h3 .it { color: var(--gold); }
+        .pricing-panel p { font-size: 0.98rem; line-height: 1.65; }
+
+        /* ===== PROCESS ===== */
+        .process-list { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.25rem; counter-reset: step; }
+        .process-step { border-top: 2px solid var(--ink); padding-top: 1.25rem; counter-increment: step; }
+        .process-step::before {
+            content: counter(step, decimal-leading-zero);
+            display: block; font-family: 'Bebas Neue', sans-serif; font-size: 2.4rem; line-height: 1;
+            color: var(--gold-deep); margin-bottom: 0.6rem;
+        }
+        .process-step h3 { font-size: 1.3rem; line-height: 1.1; margin-bottom: 0.5rem; }
+        .process-step p { color: var(--gray-text); font-size: 0.93rem; line-height: 1.55; }
+
+        /* ===== PHILOSOPHY ===== */
+        .philosophy-card {
+            max-width: 900px; margin: 0 auto;
+            padding: 3.25rem 3rem; background: var(--paper);
+            border: 1px solid var(--gray-line); border-top: 3px solid var(--gold);
+        }
+        .philosophy-card > p { color: var(--gray-text); font-size: 1.05rem; line-height: 1.75; max-width: 700px; margin: 0 auto 2rem; text-align: center; }
+        .principles { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 2.5rem; }
+        .principles li { font-size: 0.97rem; line-height: 1.5; color: var(--gray-text); padding-left: 1.25rem; position: relative; }
+        .principles li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; background: var(--gold); }
+        .principles strong { color: var(--ink); }
+
+        /* ===== EXPERTISE ===== */
+        .credentials-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-bottom: 2.5rem; }
+        .credential-item { background: var(--paper); border: 1px solid var(--gray-line); padding: 1.6rem 1.7rem; }
+        .credential-tag { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-deep); margin-bottom: 0.6rem; }
+        .credential-item h3 { font-size: 1.3rem; margin-bottom: 0.35rem; line-height: 1.1; }
+        .credential-item p { color: var(--gray-text); font-size: 0.9rem; }
+        .experience-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem 2.5rem; max-width: 980px; margin: 0 auto; }
+        .experience-list li { position: relative; padding-left: 1.25rem; color: var(--gray-text); font-size: 0.98rem; line-height: 1.5; }
+        .experience-list li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; background: var(--gold); }
+        .expertise-foot { text-align: center; margin-top: 2.5rem; color: var(--gray-text); font-size: 0.95rem; }
+        .expertise-foot .disclaimer { display: block; margin-top: 0.75rem; font-size: 0.85rem; color: var(--gray-mute-text); font-style: italic; }
+
+        /* ===== CTA / CONTACT BRIDGE (matches site) ===== */
+        .cta-bridge {
+            background: var(--ink); color: var(--paper); padding: 5rem 2rem; text-align: center;
+            position: relative; overflow: hidden;
+        }
+        .cta-bridge-inner { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; }
+        .cta-bridge h2 { font-size: clamp(1.9rem, 3.5vw, 2.8rem); line-height: 1.05; margin-bottom: 1.25rem; }
+        .cta-bridge h2 .it { color: var(--gold); }
+        .cta-bridge p { color: rgba(255,255,255,0.75); font-size: 1.02rem; margin-bottom: 2rem; line-height: 1.6; }
+        .cta-bridge .cta-alt { margin: 1.5rem 0 0; font-size: 0.92rem; }
+        .cta-bridge .cta-alt a { color: var(--gold); }
+
+        /* ===== FOOTER (matches site) ===== */
+        footer { padding: 4rem 2rem 2.5rem; background: var(--black); color: var(--paper); }
+        .footer-inner { max-width: 1200px; margin: 0 auto; }
+        .footer-top {
+            display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem;
+            padding-bottom: 2.5rem; border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .footer-brand { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1rem; }
+        .footer-brand img { height: 40px; }
+        .footer-brand-text { display: flex; flex-direction: column; font-family: 'Bebas Neue', sans-serif; line-height: 1.05; }
+        .footer-brand-text .mark { font-size: 1.1rem; color: var(--paper); letter-spacing: 0.04em; }
+        .footer-brand-text .tag { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 0.85rem; color: var(--gold); margin-top: 2px; }
+        .footer-byline { color: rgba(255,255,255,0.55); font-size: 0.9rem; max-width: 340px; line-height: 1.5; }
+        .footer-col h2 { font-family: 'Bebas Neue', sans-serif; font-size: 0.85rem; color: var(--gold); letter-spacing: 0.12em; margin-bottom: 1.25rem; }
+        .footer-col a { display: block; color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.9rem; padding: 0.3rem 0; transition: color 0.2s; }
+        .footer-col a:hover { color: var(--gold); }
+        .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .footer-bottom p { color: rgba(255,255,255,0.55); font-size: 0.78rem; }
+        .footer-bottom p a { color: var(--gold); text-decoration: none; }
+        .footer-bottom p a:hover { text-decoration: underline; }
+
+        /* ===== REVEAL ANIMATIONS (matches site) ===== */
+        .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s cubic-bezier(.2,.7,.3,1), transform 0.8s cubic-bezier(.2,.7,.3,1); }
+        .reveal.in { opacity: 1; transform: translateY(0); }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .reveal { opacity: 1; transform: none; transition: none; }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1240px) {
+            .nav-links {
+                display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--black);
+                flex-direction: column; padding: 1.25rem 1.5rem; gap: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+            .nav-links a { padding: 0.6rem 0; }
+            .nav-cta { display: inline-block; text-align: center; }
+            .nav-links.open { display: flex; }
+            .hamburger { display: flex; }
+            .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+            .hamburger.active span:nth-child(2) { opacity: 0; }
+            .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+            .process-list { grid-template-columns: repeat(3, 1fr); row-gap: 2rem; }
+        }
+        @media (max-width: 980px) {
+            .footer-top { grid-template-columns: 1fr; }
+            .areas-grid { grid-template-columns: repeat(2, 1fr); }
+            .serve-grid { grid-template-columns: repeat(2, 1fr); }
+            .examples-grid { grid-template-columns: repeat(2, 1fr); }
+            .example-card, .example-card:nth-child(4) { grid-column: auto; }
+            .example-card:last-child { grid-column: 1 / -1; }
+            .models-grid { grid-template-columns: 1fr; }
+            .pricing-panel { grid-template-columns: 1fr; gap: 1.75rem; }
+            .credentials-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 640px) {
+            nav { padding: 0.85rem 1.25rem; }
+            section { padding: 4.5rem 1.25rem; }
+            .hero { padding: 7rem 1.25rem 3.5rem; }
+            .hero-ctas a { width: 100%; text-align: center; }
+            .practice-note { padding: 1rem 1.25rem; }
+            .areas-grid, .serve-grid, .examples-grid, .credentials-grid { grid-template-columns: 1fr; }
+            .example-card:last-child { grid-column: auto; }
+            .area-card, .example-card, .model-card { padding: 1.6rem 1.5rem; }
+            .process-list { grid-template-columns: 1fr; }
+            .principles, .experience-list { grid-template-columns: 1fr; }
+            .philosophy-card { padding: 2.25rem 1.5rem; }
+            .pricing-panel { padding: 2rem 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- NAV -->
+    <nav id="mainNav" aria-label="Main">
+        <a href="index.html" class="nav-logo">
+            <img src="Logo_Transparent.png" alt="Move, Measure, Analyze home">
+            <div class="nav-logo-text">
+                <span class="mark">Move, Measure, Analyze</span>
+                <span class="sub">mobile sports science</span>
+            </div>
+        </a>
+        <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="athletes.html">Athletes</a>
+            <a href="balance.html">Balance</a>
+            <a href="performance-projections.html">Projections</a>
+            <a href="consulting.html" class="active" aria-current="page">Scientific Consulting</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="https://calendar.app.google/rgdS3V4M1pJYcNk56" target="_blank" rel="noopener" class="nav-cta">Book a Call</a>
+        </div>
+    </nav>
+
+    <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="page-title">
+        <div class="hero-inner">
+            <div class="hero-eyebrow reveal">Independent Consulting Practice</div>
+            <h1 id="page-title" class="reveal">Scientific &amp; Research Consulting</h1>
+            <p class="hero-tagline reveal">Bridging scientific research, measurement technology, and applied data analytics.</p>
+            <p class="hero-sub reveal">Move, Measure, Analyze provides independent scientific and analytical consulting to organizations and researchers seeking to improve how they collect, analyze, interpret, and apply human performance data.</p>
+            <p class="hero-sub reveal">From research design and measurement evaluation to statistical analysis and automated reporting, our services help clients translate complex data into meaningful, actionable information.</p>
+            <div class="hero-ctas reveal">
+                <a href="https://calendar.app.google/rgdS3V4M1pJYcNk56" target="_blank" rel="noopener" class="btn-primary">Schedule an Introductory Consultation<span class="visually-hidden"> (opens Google Calendar booking in a new tab)</span></a>
+                <a href="#services" class="btn-outline-dark">Explore Consulting Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRACTICE DISTINCTION -->
+    <div class="practice-note">
+        <p><strong>Looking for speed and power training support for an athlete or team?</strong> That is a separate practice. See <a href="athletes.html#consulting">Speed &amp; Power Consulting on the Athletes &amp; Teams page</a>.</p>
+    </div>
+
+    <!-- SERVICE AREAS -->
+    <section id="services" aria-labelledby="services-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="eyebrow">Consulting Service Areas</div>
+                <h2 id="services-title">Six areas of <span class="it">scientific</span> support</h2>
+                <p class="section-lead">Engagements can focus on a single area or combine several. Applications span athletics, aging, health, physical function, academic research, and technology development.</p>
+            </div>
+            <div class="areas-grid">
+
+                <article class="area-card reveal">
+                    <div class="area-num">01</div>
+                    <h3>Research &amp; Assessment Design</h3>
+                    <p>Develop scientifically responsible research and assessment methodologies tailored to specific objectives and operational constraints.</p>
+                    <div class="area-label">Services may include</div>
+                    <ul>
+                        <li>Research and experimental design</li>
+                        <li>Sample size estimation and statistical power analysis</li>
+                        <li>Assessment protocol development</li>
+                        <li>Outcome measure selection</li>
+                        <li>Methodological review</li>
+                        <li>Baseline and reassessment frameworks</li>
+                        <li>Feasibility and pilot study design</li>
+                    </ul>
+                </article>
+
+                <article class="area-card reveal">
+                    <div class="area-num">02</div>
+                    <h3>Statistical Consulting</h3>
+                    <p>Statistical support that emphasizes appropriate methodology, transparent analysis, and meaningful interpretation.</p>
+                    <div class="area-label">Services may include</div>
+                    <ul>
+                        <li>Exploratory data analysis</li>
+                        <li>Regression modeling</li>
+                        <li>Longitudinal and repeated-measures analysis</li>
+                        <li>Missing data analysis and multiple imputation</li>
+                        <li>Multivariate statistical analysis</li>
+                        <li>Statistical simulation</li>
+                        <li>Effect size estimation and uncertainty quantification</li>
+                        <li>Data visualization and interpretation</li>
+                    </ul>
+                </article>
+
+                <article class="area-card reveal">
+                    <div class="area-num">03</div>
+                    <h3>Measurement Science &amp; Technology Evaluation</h3>
+                    <p>Evaluate the quality, consistency, and practical utility of measurement systems and assessment technologies.</p>
+                    <div class="area-label">Services may include</div>
+                    <ul>
+                        <li>Test-retest reliability</li>
+                        <li>Measurement repeatability and reproducibility</li>
+                        <li>Measurement error and agreement</li>
+                        <li>Validity evaluation</li>
+                        <li>Independent reference testing</li>
+                        <li>Equipment and technology comparison</li>
+                        <li>Standardized measurement procedures</li>
+                        <li>Sensitivity to change</li>
+                    </ul>
+                    <p class="area-note">Evaluations describe how a system performed under the conditions tested. MMA is not an accredited certification laboratory and does not certify or guarantee the validity of any product.</p>
+                </article>
+
+                <article class="area-card reveal">
+                    <div class="area-num">04</div>
+                    <h3>Applied Sports Science &amp; Human Performance</h3>
+                    <p>Support for organizations developing scientifically informed performance assessment and monitoring practices.</p>
+                    <div class="area-label">Services may include</div>
+                    <ul>
+                        <li>Athlete assessment battery development</li>
+                        <li>Force plate and movement assessment protocols</li>
+                        <li>Portable assessment configurations</li>
+                        <li>Longitudinal athlete monitoring</li>
+                        <li>Performance benchmarking</li>
+                        <li>Training outcome evaluation</li>
+                        <li>Performance data interpretation</li>
+                        <li>Assessment technology selection and implementation</li>
+                    </ul>
+                    <p class="area-note">This area supports the systems an organization builds. For force plate testing sessions or athlete training plans, see <a href="athletes.html" class="text-link">Athletes &amp; Teams services</a>.</p>
+                </article>
+
+                <article class="area-card reveal">
+                    <div class="area-num">05</div>
+                    <h3>Data Science &amp; Analytics</h3>
+                    <p>Help organizations transform raw data into organized, interpretable, and actionable information.</p>
+                    <div class="area-label">Services may include</div>
+                    <ul>
+                        <li>Data cleaning and preprocessing</li>
+                        <li>Predictive modeling</li>
+                        <li>Machine learning</li>
+                        <li>Automated analytical workflows</li>
+                        <li>Interactive dashboards</li>
+                        <li>Customized performance reports</li>
+                        <li>Longitudinal data management</li>
+                        <li>Data accessibility and interoperability</li>
+                        <li>Reproducible analytical pipelines</li>
+                    </ul>
+                    <p class="area-note">Focused on analysis and reporting workflows, not enterprise software development or IT services.</p>
+                </article>
+
+                <article class="area-card reveal">
+                    <div class="area-num">06</div>
+                    <h3>Education &amp; Professional Development</h3>
+                    <p>Customized educational opportunities for organizations seeking to strengthen their understanding of scientific research and performance measurement.</p>
+                    <div class="area-label">Services may include</div>
+                    <ul>
+                        <li>Staff education and workshops</li>
+                        <li>Statistical literacy</li>
+                        <li>Research methodology</li>
+                        <li>Measurement interpretation</li>
+                        <li>Assessment standardization</li>
+                        <li>Data visualization</li>
+                        <li>Translating performance data into practical decisions</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHO WE SERVE -->
+    <section class="section-alt" id="who-we-serve" aria-labelledby="serve-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="eyebrow">Who We Serve</div>
+                <h2 id="serve-title">Organizations and researchers we can <span class="it">support</span></h2>
+                <p class="section-lead">Move, Measure, Analyze is available to support a range of organizations and individuals, including:</p>
+            </div>
+            <ul class="serve-grid reveal">
+                <li>Athletic organizations and sports academies</li>
+                <li>Collegiate and professional sports organizations</li>
+                <li>Coaches and performance professionals</li>
+                <li>Sports technology companies</li>
+                <li>Health and movement technology companies</li>
+                <li>Research laboratories and academic institutions</li>
+                <li>Independent researchers</li>
+                <li>Healthcare and rehabilitation organizations</li>
+                <li>Nonprofit and community-based organizations</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- EXAMPLE PROJECTS -->
+    <section id="examples" aria-labelledby="examples-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="eyebrow">Example Consulting Projects</div>
+                <h2 id="examples-title">What an engagement <span class="it">might</span> look like</h2>
+                <p class="section-lead">The examples below are illustrative. They describe the kinds of projects this practice is set up to take on, not completed client work.</p>
+            </div>
+            <div class="examples-grid">
+                <article class="example-card reveal">
+                    <span class="example-tag">Illustrative example</span>
+                    <h3>Sports Technology Evaluation</h3>
+                    <p>Evaluating agreement, measurement error, and repeatability between a portable performance measurement device and an appropriate reference system.</p>
+                </article>
+                <article class="example-card reveal">
+                    <span class="example-tag">Illustrative example</span>
+                    <h3>Athlete Assessment Infrastructure</h3>
+                    <p>Developing standardized performance assessments, baseline testing procedures, reassessment schedules, and longitudinal reporting for an athletic organization.</p>
+                </article>
+                <article class="example-card reveal">
+                    <span class="example-tag">Illustrative example</span>
+                    <h3>Research Design &amp; Statistical Analysis</h3>
+                    <p>Assisting researchers with study design, sample size estimation, statistical modeling, missing data, and interpretation of findings.</p>
+                </article>
+                <article class="example-card reveal">
+                    <span class="example-tag">Illustrative example</span>
+                    <h3>Human Movement &amp; Functional Assessment</h3>
+                    <p>Developing or evaluating movement assessment protocols relevant to balance, mobility, physical function, and healthy aging.</p>
+                </article>
+                <article class="example-card reveal">
+                    <span class="example-tag">Illustrative example</span>
+                    <h3>Automated Performance Reporting</h3>
+                    <p>Developing analytical workflows that transform assessment data into interpretable individual and organizational reports.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ENGAGEMENT MODELS -->
+    <section class="section-alt" id="engagement" aria-labelledby="engagement-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="eyebrow">Consulting Engagement Models</div>
+                <h2 id="engagement-title">Three ways to <span class="it">work together</span></h2>
+            </div>
+            <div class="models-grid">
+                <article class="model-card reveal">
+                    <h3>Hourly <span class="it">Consulting</span></h3>
+                    <p>Focused consultation for specific methodological, statistical, measurement, or analytical questions.</p>
+                </article>
+                <article class="model-card reveal">
+                    <h3>Project-Based <span class="it">Consulting</span></h3>
+                    <p>Customized engagements with defined objectives, deliverables, timelines, and project scope.</p>
+                </article>
+                <article class="model-card reveal">
+                    <h3>Ongoing <span class="it">Consulting</span></h3>
+                    <p>Recurring scientific and analytical support for organizations developing or maintaining assessment, research, or performance monitoring programs.</p>
+                </article>
+            </div>
+            <div class="pricing-panel reveal">
+                <div>
+                    <h3>How <span class="it">pricing</span> works</h3>
+                    <p>Pricing is set for each engagement based on project complexity, scope, deliverables, equipment requirements, and anticipated time commitment. You receive a written proposal with the scope of work and pricing before any work begins.</p>
+                </div>
+                <div>
+                    <h3>Remote and <span class="it">on-site</span></h3>
+                    <p>Remote consulting is available. On-site services are also available, subject to location, scheduling, equipment availability, and travel requirements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" aria-labelledby="process-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="eyebrow">Consulting Process</div>
+                <h2 id="process-title">From first conversation to <span class="it">findings</span></h2>
+            </div>
+            <ol class="process-list reveal">
+                <li class="process-step">
+                    <h3>Introductory Consultation</h3>
+                    <p>Discuss your objectives, current challenges, and potential needs.</p>
+                </li>
+                <li class="process-step">
+                    <h3>Project Scoping</h3>
+                    <p>Identify appropriate methodologies, deliverables, requirements, and timelines.</p>
+                </li>
+                <li class="process-step">
+                    <h3>Customized Proposal</h3>
+                    <p>Establish the scope of work, pricing, and engagement terms.</p>
+                </li>
+                <li class="process-step">
+                    <h3>Project Execution</h3>
+                    <p>Complete the agreed-upon scientific, analytical, or educational services.</p>
+                </li>
+                <li class="process-step">
+                    <h3>Delivery &amp; Interpretation</h3>
+                    <p>Communicate findings, recommendations, and applicable next steps.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="section-alt" id="philosophy" aria-labelledby="philosophy-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="eyebrow">Scientific Philosophy</div>
+                <h2 id="philosophy-title">How we <span class="it">approach</span> the work</h2>
+            </div>
+            <div class="philosophy-card reveal">
+                <p>Good analysis answers the question that was actually asked, uses measurements that can support the answer, and is honest about what the data cannot show. Every engagement is guided by the same principles.</p>
+                <ul class="principles">
+                    <li><strong>Scientific rigor.</strong> Methods chosen to fit the question, not the other way around.</li>
+                    <li><strong>Appropriate measurement.</strong> Tools and protocols matched to what needs to be measured.</li>
+                    <li><strong>Transparent, reproducible analysis.</strong> Documented steps that someone else can follow and check.</li>
+                    <li><strong>Practical applicability.</strong> Results presented in a form your team can use.</li>
+                    <li><strong>Responsible interpretation.</strong> Conclusions that stay within what the data supports.</li>
+                    <li><strong>Independence and objectivity.</strong> Findings reported as they are, whatever the result.</li>
+                    <li><strong>Recognition of uncertainty.</strong> Measurement limitations and uncertainty stated plainly, not hidden.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section id="expertise" aria-labelledby="expertise-title">
+        <div class="container">
+            <div class="section-head reveal">
+                <div class="eyebrow">Expertise &amp; Qualifications</div>
+                <h2 id="expertise-title">Founded by Dr. Ferdinand <span class="it">Delgado</span></h2>
+                <p class="section-lead">Consulting is provided directly by the founder, who combines training in exercise science, mathematics, and data science with research and coaching experience.</p>
+            </div>
+            <div class="credentials-grid">
+                <div class="credential-item reveal">
+                    <div class="credential-tag">Ph.D.</div>
+                    <h3>Exercise &amp; Nutritional Sciences</h3>
+                    <p>Emphasis in biomechanics and motor control</p>
+                </div>
+                <div class="credential-item reveal">
+                    <div class="credential-tag">M.S.</div>
+                    <h3>Kinesiology</h3>
+                    <p>Emphasis in sports science</p>
+                </div>
+                <div class="credential-item reveal">
+                    <div class="credential-tag">B.S.</div>
+                    <h3>Mathematics</h3>
+                    <p>Quantitative foundation</p>
+                </div>
+                <div class="credential-item reveal">
+                    <div class="credential-tag">Graduate Certificate</div>
+                    <h3>Data Science</h3>
+                    <p>Applied statistics and modeling</p>
+                </div>
+            </div>
+            <ul class="experience-list reveal">
+                <li>Research experience in cognition, human movement, balance, aging, and fall prevention</li>
+                <li>Experience with force plates, wearable sensors, motion analysis, and human performance assessment</li>
+                <li>Experience in statistical modeling, predictive analytics, and reproducible data analysis</li>
+                <li>More than a decade of track and field coaching experience</li>
+            </ul>
+            <p class="expertise-foot reveal">
+                <a href="about.html" class="text-link">Read more about Dr. Delgado's background</a>
+                <span class="disclaimer">Move, Measure, Analyze LLC is an independent business. Academic credentials are listed for background only and do not imply affiliation with, sponsorship by, or endorsement from any academic institution. MMA does not provide medical or diagnostic services, institutional review board (IRB) approval, or regulatory certification.</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="cta-bridge" aria-labelledby="cta-title">
+        <div class="cta-bridge-inner reveal">
+            <h2 id="cta-title">Let's discuss your <span class="it">project</span></h2>
+            <p>Whether you are developing an athlete assessment program, evaluating measurement technology, designing a research study, or seeking advanced analytical support, Move, Measure, Analyze can help identify an appropriate scientific and analytical approach.</p>
+            <a href="https://calendar.app.google/rgdS3V4M1pJYcNk56" target="_blank" rel="noopener" class="btn-primary">Schedule an Introductory Consultation<span class="visually-hidden"> (opens Google Calendar booking in a new tab)</span></a>
+            <p class="cta-alt">Prefer email? Write to <a href="mailto:fdelgadophd@movemeasure.com">fdelgadophd@movemeasure.com</a></p>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <div>
+                    <div class="footer-brand">
+                        <img src="Logo_Transparent.png" alt="Move, Measure, Analyze">
+                        <div class="footer-brand-text">
+                            <span class="mark">Move, Measure, Analyze</span>
+                            <span class="tag">mobile sports science</span>
+                        </div>
+                    </div>
+                    <p class="footer-byline">Force plate assessment, speed development consulting, and performance projections for athletes and teams, balance and fall-risk assessment for older adults, and independent scientific and research consulting.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Practice</h2>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">All Services</a>
+                    <a href="athletes.html">Athletes &amp; Teams</a>
+                    <a href="balance.html">Balance &amp; Falls</a>
+                    <a href="performance-projections.html">Track &amp; Field Projections</a>
+                    <a href="consulting.html">Scientific Consulting</a>
+                    <a href="about.html">About</a>
+                    <a href="athletes.html#contact">Contact</a>
+                </div>
+                <div class="footer-col">
+                    <h2>Connect</h2>
+                    <a href="mailto:fdelgadophd@movemeasure.com">fdelgadophd@movemeasure.com</a>
+                    <a href="https://www.instagram.com/movemeasureanalyze" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.linkedin.com/company/109068575" target="_blank" rel="noopener">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Move, Measure, Analyze LLC &middot; Dayton, OH</p>
+                <p>Designed &amp; built by <a href="https://ferdinanddelgadophd-move.github.io" target="_blank" rel="noopener">Dr. Ferdinand Delgado</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        var nav = document.getElementById('mainNav');
+        var burger = nav.querySelector('.hamburger');
+        var links = document.getElementById('navLinks');
+        function setMenu(open) {
+            burger.classList.toggle('active', open);
+            links.classList.toggle('open', open);
+            burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        burger.addEventListener('click', function() { setMenu(!links.classList.contains('open')); });
+        burger.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setMenu(!links.classList.contains('open')); }
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && links.classList.contains('open')) { setMenu(false); burger.focus(); }
+        });
+        links.querySelectorAll('a').forEach(function(link) {
+            link.addEventListener('click', function() { setMenu(false); });
+        });
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 30) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+        });
+        if ('IntersectionObserver' in window) {
+            var revealObserver = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+            document.querySelectorAll('.reveal').forEach(function(el) { revealObserver.observe(el); });
+        } else {
+            document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('in'); });
+        }
+    </script>
+</body>
+</html>
