@@ -709,6 +709,13 @@
             margin-right: 0.4rem;
             letter-spacing: 0.04em;
         }
+        .assessment-note {
+            margin-top: 1.5rem;
+            max-width: 760px;
+            font-size: 0.88rem;
+            line-height: 1.6;
+            color: var(--gray-text);
+        }
 
         /* ===== HOW IT WORKS (dark) ===== */
         .how {
@@ -1872,7 +1879,7 @@
             <span class="marquee-item"><span class="it">Hawkin Dynamics</span></span>
             <span class="marquee-item">Mobile Lab</span>
             <span class="marquee-item">Asymmetry Audit</span>
-            <span class="marquee-item"><span class="it">Return to Sport</span></span>
+            <span class="marquee-item"><span class="it">Progress Tracking</span></span>
             <span class="marquee-item">Power Development</span>
             <span class="marquee-item">Dayton, OH</span>
             <span class="marquee-item"><span class="it">Data-Driven</span></span>
@@ -1881,7 +1888,7 @@
             <span class="marquee-item"><span class="it">Hawkin Dynamics</span></span>
             <span class="marquee-item">Mobile Lab</span>
             <span class="marquee-item">Asymmetry Audit</span>
-            <span class="marquee-item"><span class="it">Return to Sport</span></span>
+            <span class="marquee-item"><span class="it">Progress Tracking</span></span>
             <span class="marquee-item">Power Development</span>
             <span class="marquee-item">Dayton, OH</span>
             <span class="marquee-item"><span class="it">Data-Driven</span></span>
@@ -1950,21 +1957,21 @@
                         <div class="explainer-item-num">iii.</div>
                         <div>
                             <h4>Reactive Ability</h4>
-                            <p>How well you absorb and redirect force &ndash; the substrate of agility, stability, and injury resilience.</p>
+                            <p>How well you absorb and redirect force: the substrate of agility, stability, and repeated quick efforts.</p>
                         </div>
                     </div>
                     <div class="explainer-item reveal reveal-delay-3">
                         <div class="explainer-item-num">iv.</div>
                         <div>
                             <h4>Asymmetries</h4>
-                            <p>Left-right differences that signal injury risk or cap performance &ndash; the kind bilateral testing hides.</p>
+                            <p>Side-to-side differences in how each limb produces force, the kind bilateral testing hides. Quantified and monitored over time to individualize training and point to areas worth a closer look.</p>
                         </div>
                     </div>
                 </div>
             </div>
 
             <p class="explainer-closer reveal">
-                Together, these signals guide training, track progress over time, and inform return-to-sport decisions with evidence rather than instinct.
+                Together, these measures guide training, track progress over time, and give coaches, athletes, and healthcare providers objective information to work from.
             </p>
         </div>
     </section>
@@ -2016,7 +2023,7 @@
                     <div class="explainer-item-num">v.</div>
                     <div>
                         <h4>Single-Leg Jumps</h4>
-                        <p>Left vs. right, averaged into one composite asymmetry score per athlete, with every measure that feeds it shown. Differences above 10% get flagged with a next step, not just a warning.</p>
+                        <p>Left vs. right, averaged into one composite asymmetry score per athlete, with every measure that feeds it shown. Differences above 10% are flagged for a closer look with a suggested next step. The 10% mark is a descriptive reporting threshold, not an established injury-risk cutoff.</p>
                     </div>
                 </div>
                 <div class="explainer-item reveal reveal-delay-1">
@@ -2029,7 +2036,7 @@
             </div>
 
             <p class="explainer-closer reveal">
-                The coach receives a team report within 48 hours: team averages, a full roster table, team graphs, a watch list with next steps, and a follow-up call to walk through it. Every athlete receives an individual report with their results, team ranks, graphs, and two training priorities. Built for track and field, football, soccer, basketball, lacrosse, baseball, and any program where speed and power decide playing time. Want a measure that is not listed? Ask on the coach call and we will build the battery around your program.
+                The coach receives a team report, typically within two to three business days of the session: team averages, a full roster table, team graphs, a watch list with next steps, and a follow-up call to walk through it. Every athlete receives an individual report with their results, team ranks, graphs, and two training priorities. Built for track and field, football, soccer, basketball, lacrosse, baseball, and any program where speed and power decide playing time. Want a measure that is not listed? Ask on the coach call and we will build the battery around your program.
             </p>
             <div class="hero-cta-row reveal" style="margin-top: 1.5rem;">
                 <a href="#contact" class="btn-primary">Book a Free Coach Call</a>
@@ -2073,7 +2080,7 @@
                         <li>Sprint distance set by your facility: ideal is a safe 30 to 40 m straightaway</li>
                         <li>Force plate power, rate of force development, and reactive strength</li>
                         <li>2&#8211;2.5 hour session (excludes warm-up)</li>
-                        <li>Team report with graphs and roster comparisons, within 48 hours</li>
+                        <li>Team report with graphs and roster comparisons, typically within 2 to 3 business days</li>
                         <li>Individual report for every athlete</li>
                         <li>Coach summary with follow-up call</li>
                         <li class="note">Retest pricing available for a mid or late season comparison.</li>
@@ -2142,7 +2149,7 @@
                     <ul class="service-details">
                         <li>4 assessments tailored to your needs</li>
                         <li>Force-velocity profiling</li>
-                        <li>Asymmetry &amp; imbalance detection</li>
+                        <li>Side-to-side (asymmetry) measurement</li>
                         <li>Individual PDF report with benchmarks</li>
                         <li>Training recommendations</li>
                     </ul>
@@ -2152,10 +2159,10 @@
                     <div style="display: grid; grid-template-columns: 1fr; gap: 1.5rem; align-items: start;">
                         <div>
                             <div class="service-tag-row">
-                                <span class="service-tag">Injured &middot; Return-to-Sport</span>
+                                <span class="service-tag">Post-Injury &middot; Rehab Monitoring</span>
                             </div>
                             <h3 style="font-size: 2.2rem;">Asymmetry <span style="font-family: 'Instrument Serif', serif; font-style: italic; color: var(--gold-dark); font-weight: 400;">Audit</span></h3>
-                            <p class="service-desc" style="margin-bottom: 1.25rem;">Single-limb testing to uncover side-to-side differences bilateral assessments can't detect &ndash; critical for injury recovery and clearance decisions.</p>
+                            <p class="service-desc" style="margin-bottom: 1.25rem;">Single-limb testing to quantify side-to-side differences that bilateral assessments can mask. Objective information to support rehabilitation monitoring and conversations with an athlete's healthcare team.</p>
                             <div class="service-price-row">
                                 <span class="service-price">$299</span>
                                 <span class="service-price-unit">/ session</span>
@@ -2164,9 +2171,10 @@
                         <ul class="service-details" style="margin-top: 0;">
                             <li>Unilateral (single-leg) jump testing</li>
                             <li>Left vs. right force comparison</li>
-                            <li>Identifies compensations bilateral tests miss</li>
-                            <li>Ideal for post-injury clearance decisions</li>
-                            <li>Detailed asymmetry report with recommendations</li>
+                            <li>Shows side-to-side differences bilateral tests can mask</li>
+                            <li>Repeatable measurements to monitor change over time</li>
+                            <li>Detailed asymmetry report with training recommendations</li>
+                            <li class="note">Medical clearance and return-to-sport decisions remain with the athlete's qualified healthcare professionals.</li>
                         </ul>
                     </div>
                 </div>
@@ -2182,11 +2190,12 @@
                         <p><strong>4&#8211;8 weeks</strong>to track progress and adjust training.</p>
                     </div>
                     <div class="freq-item">
-                        <h5>Rehab / Return-to-Sport</h5>
-                        <p><strong>1&#8211;4 weeks</strong>until cleared.</p>
+                        <h5>Rehab Monitoring</h5>
+                        <p><strong>1&#8211;4 weeks</strong>alongside the healthcare team's plan.</p>
                     </div>
                 </div>
             </div>
+            <p class="assessment-note reveal">MMA's performance assessments are intended to inform training and monitor physical performance. They do not diagnose injuries, independently predict injury risk, or provide medical clearance for return to sport.</p>
         </div>
     </section>
 
@@ -2225,7 +2234,7 @@
                     <div class="timeline-num">04<span class="timeline-num-sub">report</span></div>
                     <div class="timeline-content">
                         <h4>Reports <span class="it">delivered</span></h4>
-                        <p>Individual reports within 48 hours. Teams get a follow-up call to walk through results together &ndash; not just a stack of PDFs.</p>
+                        <p>Reports typically within two to three business days. Teams get a follow-up call to walk through results together, not just a stack of PDFs.</p>
                     </div>
                 </div>
             </div>
@@ -2254,7 +2263,7 @@
                         <div class="deliver-item-num">ii.</div>
                         <div>
                             <h4>Asymmetry Analysis</h4>
-                            <p>Left-right imbalance detection to flag injury risk and training priorities.</p>
+                            <p>Between-limb differences quantified and tracked over time, to set training priorities and flag areas for further assessment.</p>
                         </div>
                     </div>
                     <div class="deliver-item">
@@ -2419,7 +2428,7 @@
                         <li>1 training plan review and adjustment per month</li>
                         <li>1 call per month (~30 minutes)</li>
                         <li>Review of selected training data, sprint times, or video when relevant</li>
-                        <li>Email access, 72-hour weekday response</li>
+                        <li>Email access, messages typically acknowledged within 3 business days</li>
                     </ul>
                 </div>
 
@@ -2437,7 +2446,7 @@
                         <li>Up to 2 additional programming adjustments per month</li>
                         <li>Sprint, jump, strength, training-data, and selected video review</li>
                         <li>Monthly progress summary and next-block priorities</li>
-                        <li>Email access, 48-hour weekday response</li>
+                        <li>Email access, messages typically acknowledged within 2 business days</li>
                     </ul>
                 </div>
 
@@ -2455,7 +2464,7 @@
                         <li>Detailed monitoring of training trends</li>
                         <li>Monthly written performance analysis</li>
                         <li>Quarterly comprehensive performance review</li>
-                        <li>24-hour weekday response</li>
+                        <li>Priority acknowledgment, typically within 1 business day</li>
                     </ul>
                 </div>
 
@@ -2473,7 +2482,7 @@
                         <li>Review of selected sprint, jump, strength, or testing data</li>
                         <li>Training-block planning and progression support</li>
                         <li>Monthly program priorities and recommendations</li>
-                        <li>Coach access with 24-hour weekday response</li>
+                        <li>Coach access with priority acknowledgment, typically within 1 business day</li>
                         <li class="note">10+ athletes &ndash; contact for a custom quote based on roster size and scope.</li>
                     </ul>
                 </div>
@@ -2608,6 +2617,20 @@
 
                 <div class="faq-item">
                     <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+                        <span class="faq-q-left"><span class="faq-tag faq-tag-assessment">Assessment</span>How do you interpret left-right differences?</span>
+                    </div>
+                    <div class="faq-a"><p>Differences exceeding 10% may be flagged for further examination. This is a descriptive reporting threshold, not an established injury-risk cutoff. Interpretation considers the assessment task, measurement variability, individual characteristics, and previous results. A difference above 10% is not automatically a problem, and a difference below 10% is not automatically a clean bill of health. Tracking the same measures over time usually tells you more than any single number.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+                        <span class="faq-q-left"><span class="faq-tag faq-tag-assessment">Assessment</span>Can testing tell me if an athlete is ready to return to sport?</span>
+                    </div>
+                    <div class="faq-a"><p>Not on its own. Objective assessment of physical performance and between-limb differences can provide additional information to support rehabilitation monitoring and discussions with an athlete's healthcare team. Medical clearance and return-to-sport decisions remain the responsibility of qualified healthcare professionals.</p></div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
                         <span class="faq-q-left"><span class="faq-tag faq-tag-consulting">Consulting</span>What sports do you work with?</span>
                     </div>
                     <div class="faq-a"><p>Any sport where speed, acceleration, and power matter &ndash; track and field, soccer, football, basketball, lacrosse, and more. If your athlete runs, cuts, or jumps, we can help.</p></div>
@@ -2624,7 +2647,7 @@
                     <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
                         <span class="faq-q-left"><span class="faq-tag faq-tag-consulting">Consulting</span>What does a typical month of consulting look like?</span>
                     </div>
-                    <div class="faq-a"><p>It depends on the tier. Individual Essentials provides a monthly 30-minute call, one plan review and adjustment, selected data or video review, and email access. Individual Performance adds a 60-minute strategy call, weekly check-ins, ongoing programming adjustments, performance review, and a monthly progress summary. Performance Plus adds a second monthly strategy call, priority review, closer trend monitoring, and faster response. Program Consulting includes three monthly calls, ongoing program review, performance analysis, and 24-hour weekday coach access.</p></div>
+                    <div class="faq-a"><p>It depends on the tier. Individual Essentials provides a monthly 30-minute call, one plan review and adjustment, selected data or video review, and email access. Individual Performance adds a 60-minute strategy call, weekly check-ins, ongoing programming adjustments, performance review, and a monthly progress summary. Performance Plus adds a second monthly strategy call, priority review, closer trend monitoring, and faster response. Program Consulting includes three monthly calls, ongoing program review, performance analysis, and priority coach access, with messages typically acknowledged within one business day.</p></div>
                 </div>
 
                 <div class="faq-item">
@@ -2645,7 +2668,7 @@
                     <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">
                         <span class="faq-q-left">How soon do we get results?</span>
                     </div>
-                    <div class="faq-a"><p>Individual athlete assessment reports are delivered within 48 hours and include detailed analysis and recommendations. For consulting, written feedback on plan reviews is typically returned within 48 hours. Teams receive a follow-up call to walk through assessment results together rather than just sending a stack of PDFs.</p></div>
+                    <div class="faq-a"><p>Assessment reports are typically delivered within two to three business days following the assessment and include detailed analysis and recommendations. For consulting, written feedback on plan reviews is typically returned within two business days of receiving the plan. Teams receive a follow-up call to walk through assessment results together rather than just sending a stack of PDFs. Expedited services may be available by prior arrangement, subject to project requirements and availability.</p></div>
                 </div>
 
                 <div class="faq-item">
@@ -2712,7 +2735,7 @@
 
                 <div class="contact-form-wrap reveal reveal-delay-1">
                     <h3>Send a <span class="serif-it" style="color: var(--gold-deep);">message</span></h3>
-                    <p>I'll respond within 24 hours.</p>
+                    <p>Requests are typically acknowledged within two business days.</p>
                     <form class="contact-form" action="https://formspree.io/f/mvzbzyzn" method="POST">
                         <div class="form-group">
                             <label for="name">Name</label>
@@ -2728,7 +2751,7 @@
                                 <option value="">Select a service...</option>
                                 <option value="individual">Athlete Performance Assessment (Individual)</option>
                                 <option value="monitoring">3-Session Performance Package</option>
-                                <option value="asymmetry">Asymmetry Audit (Injured/RTS)</option>
+                                <option value="asymmetry">Asymmetry Audit (Post-Injury)</option>
                                 <option value="team">Team Performance Testing (Team)</option>
                                 <option value="projections-individual">Track &amp; Field Projections (Individual)</option>
                                 <option value="projections-team">Track &amp; Field Projections (Team)</option>
